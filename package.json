@@ -1,0 +1,9 @@
+{
+  "name": "n8n-continuous-ops-proof",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-proof.mjs"
+  }
+}
+
